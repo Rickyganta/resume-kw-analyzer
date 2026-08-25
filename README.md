@@ -53,3 +53,9 @@ Image-only scanned PDFs usually fail (no text layer). Use a real text PDF or DOC
 
 - Results sit in memory for now — refresh clears them
 - Scoring weights are in `lib/analyze.ts` if you want to tweak them
+
+## Live
+
+GitHub Pages: https://rickyganta.github.io/resume-kw-analyzer/
+
+Local `npm run dev` has no base path. The Pages build sets `GITHUB_PAGES=true` so assets load under `/resume-kw-analyzer/`.
